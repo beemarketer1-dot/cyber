@@ -783,6 +783,59 @@ main {
   font-weight: bold;
 }
 
+/* ===== INTERACTIVE TERMINAL EXTENSION ===== */
+.interactive-terminal {
+  width: 100%;
+  max-width: 900px;
+  background: rgba(5, 5, 5, 0.95);
+  border: 1px solid rgba(0, 255, 174, 0.4);
+  border-radius: 8px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.8), 0 0 20px rgba(0, 255, 174, 0.1);
+  overflow: hidden;
+  backdrop-filter: blur(5px);
+  margin-bottom: 60px;
+}
+
+.interactive-terminal .terminal-header {
+  border-bottom: 1px solid rgba(0, 255, 174, 0.2);
+}
+
+.interactive-terminal .terminal-body {
+  height: 450px;
+  overflow-y: auto;
+  cursor: text;
+}
+
+.interactive-terminal .terminal-history p {
+  margin: 0 0 5px 0;
+  word-wrap: break-word;
+}
+
+.interactive-terminal .terminal-input-line {
+  display: flex;
+  margin-top: 5px;
+}
+
+.interactive-terminal .terminal-input-line input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #ddd;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  outline: none;
+  margin-left: 10px;
+}
+
+/* Scrollbar styling for terminal */
+.interactive-terminal .terminal-body::-webkit-scrollbar {
+  width: 8px;
+}
+.interactive-terminal .terminal-body::-webkit-scrollbar-thumb {
+  background: rgba(0, 255, 174, 0.3);
+  border-radius: 4px;
+}
+
 .features-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));

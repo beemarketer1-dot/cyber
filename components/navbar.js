@@ -12,7 +12,7 @@ const navbarHtml = `
   <ul class="nav-links">
     <li><a href="${root}index.html">Home</a></li>
     <li><a href="${root}pages/Syllabus.html">Courses</a></li>
-    <li><a href="#">Labs</a></li>
+    <li><a href="${root}lab.html">Labs</a></li>
     <li><a href="${root}pages/apply.html">Contact</a></li>
   </ul>
 </nav>
